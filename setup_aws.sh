@@ -32,7 +32,7 @@ LISTEN_ADDR=":8443"                       # TCP & UDP listen address
 
 # PILIH SALAH SATU cara menaruh kode (lihat langkah 2):
 #   (A) git clone  -> isi URL repo kamu di sini:
-GIT_REPO_URL="https://github.com/USERNAME/golang-http-evolution.git"   # <-- GANTI INI
+GIT_REPO_URL="https://github.com/fadhlulhadirizky/golang-http-evolution.git"   # <-- GANTI INI
 #   (B) upload manual -> kosongkan GIT_REPO_URL ("") lalu scp kode ke $APP_DIR
 #       sebelum/secara terpisah (lihat README), script akan memakai yang sudah ada.
 
