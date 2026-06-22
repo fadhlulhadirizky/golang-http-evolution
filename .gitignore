@@ -1,0 +1,14 @@
+# Binari hasil build
+*.exe
+/server
+/client-bin
+golang-http-evolution
+
+# Sertifikat & private key TLS — JANGAN pernah commit private key!
+server.crt
+server.key
+*.pem
+
+# Berkas OS / editor
+.DS_Store
+*.swp
